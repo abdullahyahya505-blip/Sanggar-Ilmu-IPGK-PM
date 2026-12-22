@@ -1,0 +1,6 @@
+{
+  "name": "Sanggar Ilmu – IPGK Perempuan Melayu Melaka",
+  "description": "Visualisasi 3D interaktif konsep Sanggar Ilmu di IPGK Perempuan Melayu Melaka dengan 12 gazebo beroktagon, Blok N, Dewan Sri Kandi, dan kawalan pandangan kamera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
