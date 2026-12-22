@@ -92,6 +92,7 @@ export const SanggarHud: React.FC<SanggarHudProps> = ({
             <p className="font-semibold text-amber-300/95">Hasil Ilham:</p>
             <p>Dr. Ghazali Bin Ismail, Timbalan Pengarah, IPGK PM</p>
             <p>Dr. Mohd. Fitri Bin Lias</p>
+            <p>Ciklah Digital</p>
           </div>
         </div>
 
